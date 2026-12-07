@@ -19,6 +19,9 @@ const IntentFields = lazy(() => import('@/pages/IntentFields'));
 const IntentsAdmin = lazy(() => import('@/pages/IntentsAdmin'));
 const AppMap = lazy(() => import('@/pages/AppMap'));
 // <custom:imports>
+const IntentDenkmalobjektErfassenPage = lazy(() => import('@/pages/intents/DenkmalobjektErfassenPage'));
+import { DashboardSkeleton } from '@/components/DashboardStates';
+const IntentObjektGeprueftMarkierenPage = lazy(() => import('@/pages/intents/ObjektGeprueftMarkierenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -108,6 +111,8 @@ export default function App() {
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 <Route path="verwaltung/oeffentliche-seiten/:slug/felder" element={<PublicPageFields />} />
                 {/* <custom:routes> */}
+                <Route path="intents/denkmalobjekt-erfassen" element={<Suspense fallback={<DashboardSkeleton />}><IntentDenkmalobjektErfassenPage /></Suspense>} />
+                <Route path="intents/objekt-geprueft-markieren" element={<Suspense fallback={<DashboardSkeleton />}><IntentObjektGeprueftMarkierenPage /></Suspense>} />
                 {/* </custom:routes> */}
                 {/* An unknown hash (a bookmark from before a rebuild renamed the
                     flows, a mistyped link) must not be a blank page. */}

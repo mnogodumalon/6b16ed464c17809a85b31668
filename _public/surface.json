@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "denkmalkarte",
+      "component": "designed/Denkmalkarte",
+      "title": "Karte der Denkmäler im Landkreis",
+      "endpoints": [
+        {
+          "entity": "denkmalobjekte",
+          "op": "list",
+          "fields": [
+            "objektname",
+            "art",
+            "stilepoche",
+            "gemeinde",
+            "standort",
+            "position",
+            "foto",
+            "wikipedia_link"
+          ]
+        }
+      ]
+    }
+  ]
+}
