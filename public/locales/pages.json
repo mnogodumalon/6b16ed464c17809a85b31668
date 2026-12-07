@@ -1,0 +1,34 @@
+{
+  "pages": {
+    "en": {
+      "Alle Objekte sind aktuell geprüft.": "All objects have been reviewed recently.",
+      "Alles geprüft und freigegeben — zuletzt gepflegt: {0}.": "All reviewed and approved — last updated: {0}.",
+      "Als geprüft markieren": "Mark as reviewed",
+      "Am längsten nicht geprüft: {0}.": "Longest without review: {0}.",
+      "Art": "Type",
+      "Ausgeblendet": "Hidden",
+      "Doppelt erfasst": "Duplicate entry",
+      "Doppelt erfasst (ausgeblendet)": "Duplicate entry (hidden)",
+      "Epoche": "Era",
+      "Erstes Objekt erfassen": "Record first object",
+      "Geprüft": "Reviewed",
+      "Hauptobjekt: {0}": "Main object: {0}",
+      "Keine Doppelerfassungen — jedes Objekt steht nur einmal auf der Karte.": "No duplicate entries — each object appears only once on the map.",
+      "Lange nicht geprüft": "Not reviewed for a long time",
+      "Nie geprüft": "Never reviewed",
+      "Noch keine Denkmalobjekte erfasst — leg das erste an.": "No heritage objects recorded yet — create the first one.",
+      "Objekt erfassen": "Record object",
+      "Objekte je Art": "Objects by type",
+      "Objekte je Epoche": "Objects by era",
+      "Privat ohne Zustimmung": "Private without consent",
+      "Richte das Denkmalverzeichnis ein: Baudenkmäler, Wegkreuze und Grenzsteine erscheinen dann auf der öffentlichen Karte.": "Set up the heritage register: historic buildings, wayside crosses, and boundary stones will then appear on the public map.",
+      "Veraltet": "Outdated",
+      "Zustimmung klären": "Clarify consent",
+      "stehen in Privatbesitz ohne Zustimmung der Eigentümer — sie bleiben auf der öffentlichen Karte ausgeblendet.": "are privately owned without the owners' consent — they remain hidden on the public map.",
+      "steht in Privatbesitz ohne Zustimmung des Eigentümers — das Objekt bleibt auf der öffentlichen Karte ausgeblendet.": "is privately owned without the owner's consent — the object remains hidden on the public map.",
+      "{0} ist in Privatbesitz, aber noch nicht freigegeben und deshalb nicht öffentlich sichtbar.": "{0} is privately owned but not yet approved and therefore not publicly visible.",
+      "Öffentlich sichtbar": "Publicly visible"
+    }
+  },
+  "v": 1
+}

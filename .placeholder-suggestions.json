@@ -1,0 +1,17 @@
+{
+  "BaumeisterUndArchitektenDialog.tsx": {
+    "vorname": "z. B. Balthasar",
+    "nachname": "z. B. Neumann",
+    "lebensdaten": "z. B. 1687–1753",
+    "bemerkung": "Was ist über die Person bekannt?"
+  },
+  "DenkmalobjekteDialog.tsx": {
+    "hauptobjekt": "Welches Hauptobjekt?",
+    "objektname": "z. B. Alte Pfarrkirche",
+    "gemeinde": "z. B. Musterstadt",
+    "standort": "z. B. Hauptstraße 5",
+    "baumeister": "Welche Baumeister?",
+    "wikipedia_link": "z. B. https://de.wikipedia.org/...",
+    "zuletzt_geprueft": "Wann zuletzt geprüft?"
+  }
+}
